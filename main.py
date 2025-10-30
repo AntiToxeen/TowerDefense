@@ -76,9 +76,8 @@ class TowerBot:
             )
 
         @self.bot.message_handler(content_types=['text'])
-        def txt_handler(m:Message):
+        def txt_handler(m: Message):
             self.bot.reply_to(m, "Неизвестная команда")
-
 
     def run(self):
         self.bot.infinity_polling()
